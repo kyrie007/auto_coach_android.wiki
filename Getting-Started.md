@@ -1,1 +1,7 @@
-Geting Started Page
+AutoCoach is an Android-based mobile application to monitor a driver's driving behavior. AutoCoach uses positive reinforcement methods to raise the awareness of drivers towards habits they might not be aware of.
+
+In order to start working on this code, we use Android Studio. Follow the given steps for setting up the project on your Studio:
+1. Clone or download this Android Project.
+2. Dependencies?
+3. Configurations?
+
