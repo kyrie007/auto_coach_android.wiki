@@ -5,7 +5,7 @@ In order to start working on this code, we use Android Studio. Follow the given 
 ```
 git clone https://github.com/kyrie007/auto_coach_android.git
 ```
-use Android Studio to open Project in <AutoCoach> folder 
+use Android Studio to open Project in <AutoCoach> folder  
 2. Dependencies?
 3. Configurations?
 
