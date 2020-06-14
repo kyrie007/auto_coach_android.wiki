@@ -1,15 +1,14 @@
 AutoCoach is an Android-based mobile application to monitor a driver's driving behavior. AutoCoach uses positive reinforcement methods to raise the awareness of drivers towards habits they might not be aware of.
 
-In order to start working on this code, we use Android Studio. Follow the given steps for setting up the project on your Studio:  
-  
+In order to start working on this code, we use Android Studio. Follow the given steps for setting up the project on your Studio:
 1. Clone or download this Android Project.  
 ```
 git clone https://github.com/kyrie007/auto_coach_android.git
 ```
-   use Android Studio to open Project in "AutoCoach" folder  
+&emsp;&emsp;use Android Studio to open Project in "AutoCoach" folder
   
 2. Dependencies?  
-  All the dependencies are in lib folder, they will be imported to project after first building.  
+  All the dependencies are in lib folder, they will be imported to project after first building.
   
 3. Configurations?  
 Android SDK: 29 (Android 10)  
