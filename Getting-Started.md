@@ -14,3 +14,20 @@ Android SDK: 29 (Android 10)
 Java version: 1.8 or later
 
 
+***
+
+## Structure
+> **MainActivity.java**:  
+> **Sync**:  
+> `> SensorDetectService.java:  `  
+> `> FeedbackService.java:  `  
+> **Database**:  
+> **Bean/Event.java**:  
+> **SVM**: this folder contains offline training files for SVM model  
+> **libsvm**: this is the package files from SVM model project "libsvm"  
+> **LDA**: this folder contains offline LDA training files  
+> **models**: this folder contains post-trained LDA model files  
+
+***
+
+## MainActivity
