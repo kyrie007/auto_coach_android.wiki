@@ -16,7 +16,8 @@ Java version: 1.8 or later
 
 ***
 
-## Structure
+## Structure  
+The main part of this project is composed by MainActivity, SensorDetectService and FeedbackService. It uses the activity and service component in Adnroid development. Activity is the main page of the UI and also the start of a application. Service is the component running at the background to give function and data support.  
 > **MainActivity.java**:  
 > **Sync**:  
 > `> SensorDetectService.java:  `  
