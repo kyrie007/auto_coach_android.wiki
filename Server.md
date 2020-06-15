@@ -16,9 +16,11 @@ RAM: 2G
 >Typing in password
 
 2. Linux/Mac OS X  
->Using terminal or cmd
->type `ssh -q -l daben -p 22 175.24.40.162`
->Typing in password
+>Using terminal or cmd  
+>type `ssh -q -l daben -p 22 175.24.40.162`  
+>Typing in password  
 
-3. 
+3. GUI login  
+>using TeamViwer  
+>connect id `1560655507`  
 
