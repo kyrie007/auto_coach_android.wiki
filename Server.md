@@ -1,12 +1,3 @@
-I rent a Tencent Cloud server to store model files and data. This server is based on Linux 4.15 system(Ubuntu).  
-
-## Server Information
-IP address: 175.24.40.162  
-User name: daben  
-password: Wdb@970608  
-CPU: 1 core  
-RAM: 2G  
-
 
 ## How to log into Server
 1. Windows  
